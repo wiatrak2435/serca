@@ -194,7 +194,7 @@ public class SercaHud implements ClientModInitializer {
             if (event.button() == 0) {
                 posX += dx;
                 posY += dy;
-                return true;v
+                return true;
             }
             return super.mouseDragged(event, dx, dy);
         }
